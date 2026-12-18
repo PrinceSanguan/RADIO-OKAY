@@ -1,7 +1,7 @@
 {
-  "version": 3,
-  "updated": "2026-11-18",
-  "note": "Stations listeners asked for that the public station directory doesn't have ('stations'), frequencies for directory stations whose names have none ('fixes', so they show on the dial), and the most popular stations ('popular', first = strongest: they win their frequency, lead searches, fill new users' presets). Bump 'version' on every change. Check before pushing: python tools/check_streams.py",
+  "version": 4,
+  "updated": "2026-12-18",
+  "note": "Stations listeners asked for that the public station directory doesn't have ('stations'), frequencies for directory stations whose names have none ('fixes', so they show on the dial), and the most popular stations ('popular', first = strongest: they win their frequency, lead searches, fill new users' presets). 'youtube' lists official YouTube channels for the in-app YouTube Live screen (app 1.2.0+; older apps ignore it). Bump 'version' on every change. Check before pushing: python tools/check_streams.py",
   "popular": [
     "Love Radio Manila",
     "Barangay LS 97.1 Manila",
@@ -599,6 +599,41 @@
         "talk",
         "opm",
         "bikol"
+      ]
+    },
+    {
+      "id": "dxfb-star-fm-dipolog",
+      "name": "Star FM Dipolog",
+      "callsign": "DXFB",
+      "band": "FM",
+      "freq": 93.3,
+      "town": "Dipolog",
+      "province": "Zamboanga del Norte",
+      "url": "https://stream.zeno.fm/4r47vh2nz9duv",
+      "homepage": "https://news.bomboradyo.com",
+      "tags": [
+        "star fm",
+        "bombo",
+        "opm"
+      ]
+    },
+    {
+      "id": "dycd-retro-cebu",
+      "name": "103.5 Retro Cebu",
+      "callsign": "DYCD",
+      "band": "FM",
+      "freq": 103.5,
+      "town": "Cebu City",
+      "province": "Cebu",
+      "url": "https://us2.amfmph.com/ssl/retrocebu?mp=/stream",
+      "altUrls": [
+        "http://148.72.153.65:9232/stream"
+      ],
+      "tags": [
+        "wild fm",
+        "wild fm cebu",
+        "retro",
+        "umbn"
       ]
     }
   ],
@@ -3090,6 +3125,187 @@
       "callsign": "DXHT",
       "town": "Zamboanga City",
       "province": "Zamboanga del Sur"
+    }
+  ],
+  "youtube": [
+    {
+      "id": "dzbb",
+      "name": "Super Radyo DZBB 594",
+      "channelId": "UCYFgnkDYr-G5L_iy6DZdvSA",
+      "group": "Radio live",
+      "about": "GMA's AM radio, live every day",
+      "match": [
+        "dzbb",
+        "super radyo",
+        "dobol b"
+      ]
+    },
+    {
+      "id": "dzrh",
+      "name": "DZRH 666",
+      "channelId": "UCcTiBX8js_djhSSlmJRI99A",
+      "group": "Radio live",
+      "about": "DZRH News Television, live",
+      "match": [
+        "dzrh"
+      ]
+    },
+    {
+      "id": "dzmm",
+      "name": "DZMM Radyo Patrol 630",
+      "channelId": "UCs_VNu-FQ0WcJnD4QkmIL5w",
+      "group": "Radio live",
+      "about": "DZMM TeleRadyo, live shows",
+      "match": [
+        "dzmm",
+        "radyo patrol",
+        "radyo 630",
+        "teleradyo"
+      ]
+    },
+    {
+      "id": "rp1",
+      "name": "Radyo Pilipinas 738",
+      "channelId": "UCM7Hx3Mr7gpYi2iaRx11LhA",
+      "group": "Radio live",
+      "about": "Government radio, live",
+      "match": [
+        "radyo pilipinas",
+        "rp1",
+        "dzrb"
+      ]
+    },
+    {
+      "id": "dzxl",
+      "name": "RMN DZXL 558",
+      "channelId": "UC0x58b8W1OdhFcr3RJmJbmg",
+      "group": "Radio live",
+      "about": "RMN Manila news, live shows",
+      "match": [
+        "dzxl",
+        "rmn manila"
+      ]
+    },
+    {
+      "id": "dwiz",
+      "name": "DWIZ 882",
+      "channelId": "UCWe04Bz8YogtOksyK4O5xXw",
+      "group": "Radio live",
+      "about": "DWIZ news and shows",
+      "match": [
+        "dwiz"
+      ]
+    },
+    {
+      "id": "brigada-manila",
+      "name": "Brigada News FM 105.1 Manila",
+      "channelId": "UCWoHghMtJcMwddW3iqmMttA",
+      "group": "Radio live",
+      "about": "Brigada Manila, live shows",
+      "match": [
+        "brigada news fm mega manila",
+        "brigada manila"
+      ]
+    },
+    {
+      "id": "brigada-ph",
+      "name": "Brigada News Philippines",
+      "channelId": "UCE_KNpAbW6adN5TXDAeH6Qg",
+      "group": "Radio live",
+      "about": "Brigada national, live shows",
+      "match": []
+    },
+    {
+      "id": "bombo-ph",
+      "name": "Bombo Radyo Philippines",
+      "channelId": "UCVVw9u0pZ3nnWxx7WyE8YkQ",
+      "group": "Radio live",
+      "about": "Bombo Radyo national",
+      "match": [
+        "bombo radyo philippines"
+      ]
+    },
+    {
+      "id": "bombo-iloilo",
+      "name": "Bombo Radyo Iloilo",
+      "channelId": "UCmXvE5fVolCaDd_Fa3jqoHQ",
+      "group": "Radio live",
+      "about": "Bombo Iloilo, live shows",
+      "match": [
+        "bombo radyo iloilo"
+      ]
+    },
+    {
+      "id": "bombo-cebu",
+      "name": "Bombo Radyo Cebu",
+      "channelId": "UCWFpNjYJElBNtGIq9HLYTtw",
+      "group": "Radio live",
+      "about": "Bombo Cebu, live shows",
+      "match": [
+        "bombo radyo cebu"
+      ]
+    },
+    {
+      "id": "wish",
+      "name": "Wish 107.5",
+      "channelId": "UCdfq8-581QVUtVsa8ChVnDQ",
+      "group": "Music",
+      "about": "Wish Bus performances and music videos",
+      "match": [
+        "wish"
+      ]
+    },
+    {
+      "id": "eagle",
+      "name": "Eagle FM 95.5",
+      "channelId": "UCnHctRiBqtbae30lL-9WuHg",
+      "group": "Music",
+      "about": "Eagle FM shows",
+      "match": [
+        "eagle fm"
+      ]
+    },
+    {
+      "id": "gma",
+      "name": "GMA News",
+      "channelId": "UCqYw-CTd1dU2yGI71sEyqNw",
+      "group": "TV news",
+      "about": "GMA News live and Dobol B TV",
+      "match": [
+        "gma"
+      ]
+    },
+    {
+      "id": "abs",
+      "name": "ABS-CBN News / ANC",
+      "channelId": "UCE2606prvXQc_noEqKxVJXA",
+      "group": "TV news",
+      "about": "ANC and ABS-CBN News live",
+      "match": [
+        "anc",
+        "abs cbn",
+        "abs-cbn"
+      ]
+    },
+    {
+      "id": "ptv",
+      "name": "PTV",
+      "channelId": "UCJCUbMaY593_4SN1QPG7NFQ",
+      "group": "TV news",
+      "about": "People's Television, live",
+      "match": [
+        "ptv"
+      ]
+    },
+    {
+      "id": "net25",
+      "name": "NET25",
+      "channelId": "UC5IF8NlxMW1GkEUUqWJJBIw",
+      "group": "TV news",
+      "about": "NET25 live shows",
+      "match": [
+        "net25"
+      ]
     }
   ]
 }
