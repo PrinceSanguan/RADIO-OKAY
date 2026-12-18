@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/Android-8.0%2B-0A6B4E?style=for-the-badge" alt="Android 8.0 or newer">
 </p>
 
-<h3 align="center">Philippine FM & AM radio and the world's stations, in one simple app.</h3>
+<h3 align="center">Philippine FM & AM radio, YouTube Live news and the world's stations, in one simple app.</h3>
 
 <p align="center">
   Big LED numbers, a dial you can slide, and six preset buttons, just like the radio at home.<br>
@@ -21,9 +21,10 @@
 
 | Where will you listen? | Get it here |
 |---|---|
-| 📱 **Android phone or tablet** | [**Radio Okay 1.1.1**](https://github.com/PrinceSanguan/Radio-Okay/releases/latest): tap `RadioOkay-1.1.1.apk` under **Assets** |
+| 📱 **Android phone or tablet** | [**Radio Okay 1.2.0**](https://github.com/PrinceSanguan/Radio-Okay/releases/latest): tap `RadioOkay-1.2.0.apk` under **Assets** |
+| 📺 **Android TV or TV box** | The same `RadioOkay-1.2.0.apk`. It shows up on the TV home screen and works with the remote. |
 
-> **Tagalog:** Buksan ang link sa **Chrome** (hindi sa loob ng Facebook o Messenger), i-tap ang `RadioOkay-1.1.1.apk`, tapos **Install**. Kapag sinabi ng phone na bawal, i-on ang **"Allow from this source"** at i-tap ulit ang Install. Libre ito, walang bayad, walang account.
+> **Tagalog:** Buksan ang link sa **Chrome** (hindi sa loob ng Facebook o Messenger), i-tap ang `RadioOkay-1.2.0.apk`, tapos **Install**. Kapag sinabi ng phone na bawal, i-on ang **"Allow from this source"** at i-tap ulit ang Install. Libre ito, walang bayad, walang account.
 
 Already installed? You don't need to come back here. Radio Okay tells you when a new version is out and updates itself inside the app.
 
@@ -31,7 +32,9 @@ Already installed? You don't need to come back here. Radio Okay tells you when a
 
 - **As easy as a real radio.** Slide the dial, tap ◀◀ ▶▶ to jump to the next station, or press P1 to P6. If you've used a radio, you already know how to use it.
 - **The Philippines, ready to play.** Over 700 Philippine stations, more than 550 of them on their real FM/AM frequency, with a filter for Metro Manila, Cebu, Davao, Tacloban, Bohol and more. Favourites like Love Radio 90.7 and Barangay LS 97.1 come first on the dial. Stations listeners ask for get added, even ones the big directories miss.
-- **Find it fast.** Type a name, a frequency (`93.5`), a call sign (`DYTM`) or a town (`Ormoc`) and it's there.
+- **Find it fast.** Type a name, a frequency (`93.5`), a call sign (`DYTM`) or a town (`Ormoc`) and it's there. Many stations on one frequency? Their names show under the dial: tap the one you want.
+- **YouTube Live, built in.** Super Radyo DZBB, DZRH, DZMM, Radyo Pilipinas, Bombo Radyo, Brigada, GMA News, ANC, PTV, NET25 and more: open a channel and it finds the live stream for you.
+- **On your TV too.** Install it on an Android TV or TV box and use the remote.
 - **And the rest of the world.** Thousands of stations from every country, by genre or by name.
 - **Keep the show.** Record with one tap, or schedule a recording for later, even with the app closed. Recordings play without internet.
 - **Yours only.** No account, no ads, no tracking. Everything stays on your phone.
@@ -45,15 +48,16 @@ Already installed? You don't need to come back here. Radio Okay tells you when a
 | | |
 |---|---|
 | 📻 **FM & AM dial** | A big LED frequency, a sliding dial (digital or analog look), seek ◀◀ ▶▶, **Auto Scan** that finds the live stations, presets **P1–P6** for FM and AM, and a keypad: type `983` for 98.3. |
-| 🔎 **Search** | One tap from the home screen. Search by name, frequency, call sign or town, mix words (`love tacloban`, `bohol fm`), or tap a place chip. |
+| 📺 **YouTube Live** | A YouTube tab with the live streams of Philippine radio and news channels (DZBB, DZRH, DZMM, Radyo Pilipinas, RMN DZXL, Bombo, Brigada, GMA, ANC, PTV, NET25, Wish 107.5…). It finds what's live now, falls back to the newest video, goes full screen, and opens in the YouTube app with one tap. Radio stations with a YouTube channel get a **Watch live** button. Videos play in YouTube's own player while the screen is open. |
+| 🔎 **Search** | One tap from the home screen. Search by name, frequency, call sign or town, mix words (`love tacloban`, `bohol fm`), or tap a place chip. YouTube Live channels show up too. Not found? Add it by its stream link, or request it. |
 | 🌏 **Browse** | Philippines by FM, AM, Online and All; the world by country, genre or name. Popular, trending, **For you** picks and **Recently played**. |
-| 🎵 **Now playing** | The song title and artist when the station sends them, also on the lock screen. Signal bars, stream quality, and a backup stream when one goes down. |
+| 🎵 **Now playing** | The song name in a big card when the station sends it (slogans and blanks are filtered out), **Find on YouTube**, Copy, and the songs played earlier. Also on the lock screen. Signal bars, stream quality, and a backup stream when one goes down. |
 | ⭐ **Favorites & library** | Favorites that work offline, categories, your own names and logos, notes, history, and four layouts (list, compact, grid, card). Import and export your stations (JSON, M3U, PLS). |
 | ⏺️ **Recording** | One-tap REC, scheduled recordings, a time limit, rename, share, **Save to Music**, and automatic clean-up when space runs low. |
-| 🎚️ **Sound** | A 10-band equalizer with 10 presets (Rock, Pop, Jazz, Bass Boost, Vocal and more), bass, treble, balance, mono, stereo widen, volume leveling, a visualizer, and your choice of speaker, headphones or Bluetooth. |
+| 🎚️ **Sound** | A 10-band equalizer with 10 presets (Rock, Pop, Jazz, Bass Boost, Vocal and more), bass, treble, balance, mono, stereo widen, volume leveling, and your choice of speaker, headphones or Bluetooth. A colourful visualizer and equalizer: Rainbow, Mirror, LED meter, Fire, Ocean or the app's colour. |
 | ⏰ **Alarm & sleep timer** | Wake up to your station (it falls back to an alarm tone if the stream fails). The **sleep timer** sits on the home screen: pick 5 min to 2 hours or your own minutes, watch the countdown, add +15 min, and it fades out. |
 | 📊 **Listening stats** | Hours per station, a listening calendar and your top genres. |
-| 📱 **On your phone** | Notification and lock-screen controls, headset and Bluetooth buttons, a home-screen widget, a Quick Settings tile and Android Auto. |
+| 📱 **On your phone and TV** | Notification and lock-screen controls, headset and Bluetooth buttons, a home-screen widget, a Quick Settings tile, Android Auto, and **Android TV** (TV home screen banner, remote control with a clear focus highlight). |
 | 🎨 **Your look** | Five colours (Green, Ocean blue, Purple night, Rose, Soft dark), dark, AMOLED black or light, and your own background picture. |
 | 📶 **Data saver** | Shows how many MB an hour a station uses, warns you on mobile data, and has a Wi-Fi only mode. |
 | 🔍 **Device Check** | Tells you if your phone has a built-in FM radio app, and opens it. |
@@ -67,13 +71,13 @@ Android doesn't let ordinary apps use a phone's FM chip: only the phone maker's 
 
 | | |
 |---|---|
-| ✅ **Android 8.0 or newer** | Phones and tablets |
+| ✅ **Android 8.0 or newer** | Phones, tablets, Android TV and TV boxes |
 | 🌐 **Internet** | Wi-Fi or mobile data to listen (recordings play offline) |
 | 💾 **Space** | About 5 MB for the app, plus your recordings |
 
 ## Privacy
 
-No account, no ads, no analytics. History, favorites and recordings never leave your phone, and you can pause or clear your history any time. **Privacy & Permissions** in the app shows every permission and why it's there.
+No account, no ads, no analytics. History, favorites and recordings never leave your phone, and you can pause or clear your history any time. When you open YouTube Live, the video comes from YouTube's own player, so YouTube's ads and Google's privacy policy apply to that screen. **Privacy & Permissions** in the app shows every permission and why it's there.
 
 | Permission | Why |
 |---|---|
@@ -123,7 +127,7 @@ Radio Okay is free to download and use. Its source code is not public.
 
 It is built with open-source libraries, used unmodified: Jetpack Compose, AndroidX and Media3 (ExoPlayer), OkHttp, Coil and kotlinx, under the Apache License 2.0, and the Oswald and Inter fonts, under the SIL Open Font License 1.1.
 
-Station names, logos and streams belong to their broadcasters. Recordings are for personal use only.
+Station names, logos and streams belong to their broadcasters. Recordings are for personal use only. YouTube videos play in YouTube's own embedded player and are subject to the [YouTube Terms of Service](https://www.youtube.com/t/terms) and the [Google Privacy Policy](https://policies.google.com/privacy); Radio Okay doesn't download or record them.
 
 <p align="center">
   <br>
